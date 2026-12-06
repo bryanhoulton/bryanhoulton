@@ -1,6 +1,6 @@
 type Quote = {
   text: string;
-  source?: string;
+  source: string;
   link?: string;
 };
 
@@ -12,6 +12,10 @@ const quotes: Quote[] = [
   {
     text: "Keep in mind that many people have died for their beliefs; its actually quite common. The real courage is in living and suffering for what you believe.",
     source: "Brom - Eragon, by Christopher Paolini",
+  },
+  {
+    text: "A viler evil than to murder a man, is to sell him suicide as an act of virtue",
+    source: "Francisco d’Anconia, Atlas Shrugged, by Ayn Rand",
   },
   {
     text: "You will wander blindly into the universe's libraries, all hubris, all certainty, and barely be out the door before you realize you didn't understand a damn thing you read. … Nature's imagination is better than yours, and she is under no obligation to make herself comprehensible.",
@@ -132,9 +136,6 @@ const quotes: Quote[] = [
   {
     text: "Your life will not go unnoticed because I will notice it. Your life will not go unwitnessed because I will be your witness.",
     source: "Shall We Dance",
-  },
-  {
-    text: "A viler evil than to murder a man, is to sell him suicide as an act of virtue",
   },
 ];
 
