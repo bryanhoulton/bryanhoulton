@@ -1,6 +1,6 @@
 type Quote = {
   text: string;
-  source: string;
+  source?: string;
   link?: string;
 };
 
@@ -132,6 +132,9 @@ const quotes: Quote[] = [
   {
     text: "Your life will not go unnoticed because I will notice it. Your life will not go unwitnessed because I will be your witness.",
     source: "Shall We Dance",
+  },
+  {
+    text: "A viler evil than to murder a man, is to sell him suicide as an act of virtue",
   },
 ];
 
